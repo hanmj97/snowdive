@@ -1,0 +1,11 @@
+SNOWDIVE · Web Edition
+3D rendering by Three.js · MIT · lib/three-license.txt
+Ski resort and equipment · Tevy · CC0 · https://tevy.dev/
+Adapted skier · Mint · CC0 · https://mint.gg/free-3d-models/skier-character
+Snow 02 and Rock Face 01 · Poly Haven · CC0 · https://polyhaven.com/
+Mountain relief · Mapzen Terrain Tiles · https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers.
+Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+Global ETOPO1 terrain data from U.S. National Oceanic and Atmospheric Administration.
+The resort, obstacles and trail layout are fictional.

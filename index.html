@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0b1b29">
+<title>SNOWDIVE · 알파인 리조트</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="world" aria-label="스노우다이브 3D 스키장"></canvas>
+<div id="wash"></div>
+<header>
+<div class="brand"><img src="mark.svg" alt=""><span>SNOWDIVE</span></div>
+<div class="widgets">
+<button id="sound" title="소리 켜기" aria-label="소리 켜기"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="m16 9 6 6m0-6-6 6"/></svg></button>
+<button id="full" title="전체화면" aria-label="전체화면"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></svg></button>
+<button id="pause" hidden title="일시 정지 (Esc)" aria-label="일시 정지"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+</div>
+</header>
+<main id="home">
+<div class="titles">
+<div class="tag"><i></i> ALPINE FREERIDE</div>
+<h1>SNOWDIVE</h1>
+<div class="summary"><span>활강 거리 <b>3.0 km</b></span><span>표고차 <b>1,310 m</b></span><span>코스 <b>3개</b></span></div>
+<div id="actions" hidden>
+<button class="primary" id="start">스키장 입장</button>
+<button class="glass" id="quick">정상에서 시작</button>
+</div>
+<div id="progress"><div></div><span>설산을 불러오는 중</span></div>
+</div>
+<footer><button id="guide"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8"/></svg>조작법</button>
+<button id="share"><svg viewBox="0 0 24 24"><path d="M9 15l6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg>친구 초대</button>
+<a href="credits.txt" target="_blank" rel="noopener">제작 정보</a></footer>
+</main>
+<section id="hud" hidden>
+<div id="stats"></div><div id="labels"></div>
+<div id="condition" hidden></div>
+<div id="readout"><div id="speed"></div><div id="range"></div></div>
+<div id="balance" hidden><div></div><b></b></div>
+<div id="notice"></div><div id="help"></div>
+<div id="touch"></div>
+</section>
+<section id="overlay" hidden><div id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></div></section>
+<div id="toast" role="status"></div>
+<script type="module" src="game.js"></script>
+</body></html>
